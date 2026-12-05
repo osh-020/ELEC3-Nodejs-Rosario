@@ -1,0 +1,13 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "description": "N6 - Middleware and API Testing",
+  "license": "ISC",
+  "author": "Joshua Soriano Rosario",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  }
+}
