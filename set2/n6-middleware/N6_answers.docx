@@ -1,0 +1,13 @@
+N6 Answers – Middleware and API Testing
+Name: Joshua Soriano Rosario
+Section: IV BSIT B
+
+Middleware is a function that runs after the server receives a request 
+and before the request reaches the route handler. It can perform tasks 
+that are shared by different routes. In my program, the logger middleware 
+runs first and records the request method, URL, and date and time in the t
+erminal. After logging the request, it calls next() so the next middleware 
+can run. The JSON middleware then sets the Content-Type header to application/json 
+and also calls next(). After both middleware functions finish, the request 
+continues to the route handler, which processes the endpoint and sends 
+the response.
